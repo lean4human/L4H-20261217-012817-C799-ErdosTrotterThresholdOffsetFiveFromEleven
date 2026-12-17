@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012817-C799-ErdosTrotterThresholdOffsetFiveFromEleven",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d7205ae143a2ddf4f07515fd7e889c1c24e604c75a76fffcbd1119568f3095cd",
+      "source": {
+        "revision": "c4dc5424aeb39742b76edb230c04f70509c644eb",
+        "path": "README.md",
+        "sha256": "8489730c16bc0305f00b3af14b91b9101d348eb1c1ea762b597f10b358b4d5fa",
+        "authors": [
+          "mthiim"
+        ],
+        "locator": "Erdős Problems discussion #776, mthiim, 15 July 2026, post 7700, exploratory conjecture.",
+        "prior_credit": "The account mthiim reported the multiplicity-eleven calculation and proposed the uniform formula. The later proof package coordinated by M. Thiim supplies a written argument and a fixed Lean theorem for this range."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $n_0(r)=2r+5$ for every integer $r\\ge 11$?",
+          "title": "Offset five from multiplicity eleven in the Erdős–Trotter antichain threshold",
+          "value": "The proposed formula specifies an exact eventual value and the starting multiplicity for its uniform validity."
+        },
+        "zh": {
+          "statement": "是否对每个整数 $r\\ge 11$ 都有 $n_0(r)=2r+5$？",
+          "title": "Erdős–Trotter 反链阈值从重数十一开始的偏移量为五",
+          "value": "这一公式同时给出最终阈值的精确值，以及公式统一成立的起始重数。"
+        }
+      }
+    }
+  }
 }
